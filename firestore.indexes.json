@@ -1,0 +1,47 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "accesses",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "condoId", "order": "ASCENDING" },
+        { "fieldPath": "isActive", "order": "ASCENDING" },
+        { "fieldPath": "createdAt", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "accesses",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "condoId", "order": "ASCENDING" },
+        { "fieldPath": "status", "order": "ASCENDING" },
+        { "fieldPath": "createdAt", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "accesses",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "condoId", "order": "ASCENDING" },
+        { "fieldPath": "createdAt", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "visitors",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "condoId", "order": "ASCENDING" },
+        { "fieldPath": "name", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "visitors",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "condoId", "order": "ASCENDING" },
+        { "fieldPath": "plate", "order": "ASCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}
